@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dhaval Patel | Mechatronics Engineer</title>
+<meta name="description" content="Dhaval Patel works on industrial automation, controls and machine reliability in Ontario. Explore his experience, tools and a simulated machine cycle.">
+<link rel="icon" href="/mark.svg">
+</head>
+<body>
+<header><nav class="width">
+<a class="brand" href="#home" aria-label="Dhaval Patel home"><img src="/mark.svg" width="45" alt="">Dhaval Patel</a>
+<div id="links"><a href="#home">Home</a><a href="#work">Experience</a><a href="#lab">Machine lab</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+<div class="tools">
+<button id="motion" title="Pause animations" aria-label="Pause animations" aria-pressed="false"><i data-lucide="pause"></i><i data-lucide="play"></i></button>
+<button id="audio" title="Mute sound" aria-label="Mute sound" aria-pressed="true"><i data-lucide="volume-2"></i></button>
+<a class="outline btn" href="/Dhaval-Patel-Resume.pdf" download>Resume <i data-lucide="download"></i></a>
+<button id="menu" aria-label="Toggle navigation" aria-expanded="false"><i data-lucide="menu"></i></button>
+</div></nav><div id="progress"></div></header>
+<main>
+<section id="home">
+<div class="hero width">
+<div class="intro">
+<div class="tag"><span></span>Mechatronics Engineer</div>
+<h1>Dhaval Patel<span>.</span></h1>
+<h2>Automation, controls <br>and machine reliability.</h2>
+<p>I investigate why machines stop, trace recurring faults and build tools that help service teams spot problems earlier.</p>
+<div class="actions">
+  <a class="btn primary" href="#work"><span>View experience</span><i data-lucide="arrow-down"></i></a>
+  <a class="btn challenge" href="#robot-game" aria-label="Learn robotics with the pick and place game"><i data-lucide="gamepad-2"></i><span>Learn robotics</span></a>
+  <a class="btn outline" href="#contact"><span>Get in touch</span><i data-lucide="arrow-up-right"></i></a>
+</div>
+<div class="location"><i data-lucide="map-pin"></i> Greater Toronto Area, Ontario</div>
+</div>
+<div class="viewport">
+<div class="grid"></div>
+<canvas tabindex="0" aria-label="Orange industrial robot arm. Drag or use the arrow keys to rotate. Press Enter to move the gripper."></canvas>
+<div class="hud"><b></b> ARM 01 &nbsp; / &nbsp; SIMULATION</div>
+<div class="readout"><svg viewBox="0 0 78 24" aria-hidden="true"><path d="M0 12H78" stroke="#39556b" stroke-width="1" stroke-dasharray="3 3"/><path id="trace" stroke="#75dbf8" stroke-width="1.4" fill="none"/><circle id="sample" r="2.3" cx="76" cy="12" fill="#ff792e"/></svg>J2 &nbsp; <strong id="angle">29°</strong></div>
+<div class="controls">
+<button id="play" title="Play or pause"><i data-lucide="pause"></i><i data-lucide="play"></i></button>
+<button id="grip" aria-pressed="false" title="Move gripper"><i data-lucide="grab"></i> Gripper</button>
+<span><i data-lucide="rotate-3d"></i> Drag to rotate</span>
+</div>
+</div>
+</div>
+<div class="width specialties" id="skills"></div>
+</section>
+<section id="work" class="width block">
+<div class="tag"><span></span>01 / Experience</div><h2>On the plant floor<span>.</span></h2>
+<div id="jobs"></div>
+</section>
+<section id="lab"><div class="width block">
+<div class="tag"><span></span>02 / Machine lab</div><h2>Why did the cycle slow down<span>?</span></h2>
+<p>Compare a normal moulding cycle with a slower one. Pick a stage to investigate. These are simulated readings.</p>
+<div class="labpanel"><div><div class="key"><b></b> Normal <b></b> Current <small>Seconds</small></div><div id="bars"></div><div id="track"></div></div>
+<aside><div class="tag" id="case"></div><h3 id="total"></h3><p id="feedback" aria-live="polite"></p><button id="next" class="outline btn">Next case <i data-lucide="refresh-cw"></i></button></aside></div>
+<div id="robot-game"></div>
+</div></section>
+<section class="width block" id="about">
+<div class="tag"><span></span>03 / About</div><h2>From maintenance to monitoring<span>.</span></h2>
+<div class="columns"><div><p>I started in industrial maintenance in Gujarat, working with moulding machines and extruders. In Ontario, I studied electromechanical systems and programmed a controller for mobile equipment.</p><p>At Husky Technologies, I follow the signals machines send back. An alarm tells me where to start. The cycle history helps me understand what changed.</p><small>English &nbsp; / &nbsp; Hindi &nbsp; / &nbsp; Gujarati</small>
+<details class="training"><summary><i data-lucide="graduation-cap"></i>Training<i data-lucide="chevron-down"></i></summary>
+<ul><li>Basic Pneumatic Systems</li><li>Manufacturing Engineer Training</li><li>Arduino Workshop</li><li>Programming for Everybody (Getting Started with Python)</li></ul>
+</details></div>
+<div><article><small>2021 to 2023</small><h3>Sheridan College</h3>Electromechanical Engineering Technician Diploma</article><article><small>2016 to 2020</small><h3>Ganpat University</h3>BTech in Mechatronics, Robotics and Automation Engineering</article></div></div>
+</section>
+<section id="contact"><div class="width block"><div class="contact-info"><div class="tag"><span></span>04 / Contact</div><h2>Let’s talk controls<span>.</span></h2><div class="actions"><a class="primary btn" href="mailto:dhavalwork312@gmail.com"><i data-lucide="mail"></i> dhavalwork312@gmail.com</a><a class="outline btn" href="tel:+14379867097"><i data-lucide="phone"></i>+1 (437) 986-7097</a><a class="outline btn" href="https://www.linkedin.com/in/dhaval312/"><i data-lucide="linkedin"></i>LinkedIn</a></div>
+</div><div id="sorter"></div></div></section>
+</main>
+<footer class="width">© Dhaval Patel <a href="#home">Back to top ↑</a></footer>
+<button id="bot" aria-label="Ask Servo" aria-expanded="false" aria-controls="chat">Ask Servo</button>
+<section id="chat" hidden aria-label="Servo portfolio assistant">
+<div class="chathead"><div><strong>Servo</strong><small id="mode">Profile lookup</small></div><div class="monitor" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><button aria-label="Close chat"><i data-lucide="x"></i></button></div>
+<div id="history" aria-live="polite"><div>I’m Servo, Dhaval’s portfolio assistant. Type or dictate a question about his work, tools or education.</div></div>
+<div id="suggest"></div>
+<form><input required maxlength="380" aria-label="Question" placeholder="Ask about Dhaval…" autocomplete="off">
+<button type="button" aria-label="Start voice typing" id="mic" title="Start voice typing" aria-pressed="false"><i data-lucide="mic"></i><i data-lucide="square"></i></button>
+<button type="submit" aria-label="Send"><i data-lucide="send"></i></button></form><div role="status" id="speech"></div>
+</section>
+<script type="module" src="/src/main.js"></script>
+</body></html>

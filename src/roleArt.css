@@ -1,0 +1,84 @@
+svg.role-art{
+  display:block;
+  width:100%;
+  height:auto;
+  min-width:0;
+  align-self:center;
+  border:1px solid #2b4053;
+  border-radius:13px;
+  stroke-width:1;
+  background:
+    linear-gradient(#89cff913 1px,transparent 1px) 50% 50% / 5% 8.594%,
+    linear-gradient(90deg,#89cff913 1px,transparent 1px) 50% 50% / 5% 8.594%,
+    radial-gradient(ellipse,#183044,#0d1721 70%);
+}
+.role-art text{
+  fill:#a9c0d4;
+  font:500 13px "IBM Plex Mono", monospace;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+.role-art text.ra-title{
+  fill:#e0ebf4;
+  font-size:14px;
+}
+
+.role-art .ra-platen{animation:ra-clamp 4s ease-in-out infinite}
+.role-art .ra-inject{animation:ra-flow 4s linear infinite}
+.role-art .ra-part{animation:ra-eject 4s ease-in infinite}
+.role-art .ra-feed{animation:ra-feed .7s linear infinite}
+.role-art .ra-lamp{animation:ra-blink 1.5s ease-in-out infinite}
+.role-art .ra-alt{animation-delay:-.75s}
+.role-art .ra-signal,.role-art .ra-return{
+  stroke-dasharray:15 55;
+  animation:ra-packet 1.5s linear infinite;
+}
+.role-art .ra-return{animation-delay:-.75s}
+.role-art .ra-scan{animation:ra-scan 2s linear infinite}
+.role-art .ra-spool{animation:ra-valve 3s ease-in-out infinite}
+.role-art .ra-spin,.role-art .ra-inverse{animation:ra-turn 6s linear infinite}
+.role-art .ra-inverse{animation-direction:reverse}
+.role-art .ra-auger{animation:ra-screw .9s linear infinite}
+.role-art .ra-heat{animation:ra-rise 2.2s ease-out infinite}
+.role-art .ra-chuck{animation:ra-drill 2s linear infinite}
+.role-art .ra-running{animation:running 2s linear infinite}
+.role-art .ra-trigger{animation:press 2s ease-in-out infinite}
+.role-art .ra-bit{animation:flutes 2s linear infinite}
+@keyframes running{0%,24%,99%,100%{opacity:0}35%,85%{opacity:1}}
+@keyframes press{0%,20%,97%,100%{transform:none}25%,85%{transform:translateX(9px)}}
+@keyframes flutes{0%,25%{stroke-dashoffset:0}35%{stroke-dashoffset:-16}85%{stroke-dashoffset:-190}98%,100%{stroke-dashoffset:-210}}
+
+/* Draw a still diagram when the panel is closed or motion is disabled. */
+details:not([open]) .role-art *,
+html.motion-off .role-art *,
+html.page-hidden .role-art *{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){
+  html:not(.motion-on) .role-art *{animation:none!important}
+}
+@keyframes ra-clamp{
+  0%,12%,80%,100%{transform:translateX(0)}
+  31%,62%{transform:translateX(34px)}
+}
+@keyframes ra-flow{
+  0%,29%{opacity:0;stroke-dashoffset:0}
+  31%,55%{opacity:1}
+  61%,100%{opacity:0;stroke-dashoffset:-132}
+}
+@keyframes ra-eject{
+  0%,34%{opacity:0}
+  51%,78%{opacity:1;transform:translate(6px,0)}
+  88%,100%{opacity:0;transform:translate(-10px,25px)}
+}
+@keyframes ra-feed{to{stroke-dashoffset:-18}}
+@keyframes ra-blink{50%{opacity:.3}}
+@keyframes ra-packet{to{stroke-dashoffset:-140}}
+@keyframes ra-scan{to{transform:translateX(70px)}}
+@keyframes ra-valve{22%,52%{transform:translateX(14px)}}
+@keyframes ra-turn{to{transform:rotate(360deg)}}
+@keyframes ra-screw{to{transform:translateX(23px)}}
+@keyframes ra-rise{
+  0%{transform:translateY(6px);opacity:.2}
+  50%{opacity:1}
+  100%{transform:translateY(-9px);opacity:0}
+}
+@keyframes ra-drill{0%,25%{transform:translateY(0)}35%{transform:translateY(10px)}85%{transform:translateY(136px)}98%,100%{transform:translateY(150px)}}

@@ -1,0 +1,53 @@
+.fasteners{
+  position:fixed;
+  inset:0;
+  z-index:12;
+  overflow:hidden;
+  pointer-events:none;
+  contain:strict;
+}
+.fasteners *{pointer-events:none}
+.fasteners .impact{position:absolute;width:0;height:0;color:#ffb261}
+.fasteners svg{
+  position:absolute;
+  filter:drop-shadow(0 1px 1px #0005);
+  stroke-width:1;
+}
+.fasteners .loose-screw{width:16px;height:9px;left:-8px;top:-4.5px}
+.fasteners .loose-screw:last-child{width:13px;height:7px;left:-6.5px;top:-3.5px}
+.fasteners .loose-nut{width:10px;height:10px;left:-5px;top:-5px}
+.fasteners .impact:before{
+  content:'';
+  position:absolute;
+  inset:-11px;
+  border-radius:50%;
+  border:1px solid #b8ecff;
+  animation:metal-ring .29s ease-out forwards;
+}
+.fasteners span{
+  position:absolute;
+  left:0;
+  top:-1px;
+  width:7px;
+  height:2px;
+  border-radius:2px;
+  background:currentColor;
+  box-shadow:0 0 4px currentColor;
+  animation:metal-spark .26s ease-out forwards;
+}
+.fasteners span:nth-child(even){color:#bcecff}
+.fasteners .with-hardware:before{inset:-6px;border-color:#b8ecff66}
+.fasteners .with-hardware span{width:5px;height:1px;box-shadow:none;opacity:.55}
+.fasteners .with-hardware svg{animation:hardware-fade .76s ease-in-out both}
+@keyframes hardware-fade{
+  0%,100%{opacity:0}
+  10%,35%{opacity:.76}
+}
+@keyframes metal-ring{
+  from{transform:scale(.25);opacity:.95}
+  to{transform:scale(1.8);opacity:0}
+}
+@keyframes metal-spark{
+  from{transform:rotate(var(--direction)) translateX(4px)}
+  to{transform:rotate(var(--direction)) translateX(26px) scaleX(.15);opacity:0}
+}

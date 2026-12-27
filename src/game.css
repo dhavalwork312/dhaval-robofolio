@@ -1,0 +1,124 @@
+#robot-game{
+  margin-top:26px;
+  display:grid;
+  grid-template-columns:1.25fr 1fr;
+  gap:5%;
+  background:#080d13;
+  border:1px solid var(--line);
+  border-radius:15px;
+  overflow:hidden;
+  align-items:center;
+}
+#robot-game .pick-stage{
+  min-width:0;
+  background:
+   linear-gradient(#8ac9ff0c 1px,transparent 1px) 50% 50% / 24px 24px,
+   linear-gradient(90deg,#8ac9ff0c 1px,transparent 1px) 50% 50% / 24px 24px,
+   radial-gradient(ellipse at 54% 39%,#1b344a,#0c1721 75%);
+  border-right:1px solid var(--line);
+  align-self:stretch;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+#robot-game .pick-top{
+  display:flex;
+  justify-content:space-between;
+  gap:5px;
+  padding:5% 5% 0;
+  font:var(--mono);
+  color:var(--ice)
+}
+#robot-game .pick-scene{
+  width:100%;
+  height:auto;
+  max-height:370px;
+  stroke-width:1;
+  display:block;
+}
+#robot-game .pick-scene text{
+  font:500 15px "IBM Plex Mono",monospace;
+  letter-spacing:1px;
+  fill:#bdd3e4
+}
+#robot-game .pick-panel{padding:36px 10% 36px 0}
+#robot-game h3{font-size:clamp(26px,2.6vw,40px);margin-bottom:16px}
+#robot-game p{font-size:16px;min-height:5.1em;line-height:1.65;margin:0 0 20px}
+#robot-game .blocked{color:#ffab77}
+#robot-game .success{color:#77ebc8}
+#robot-game .pick-keys{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+#robot-game button{
+  justify-content:center;
+  min-height:46px;
+  border-radius:8px;
+  font-size:15px;
+  font-weight:750
+}
+#robot-game .pick-keys button{
+  background:#182634;
+  border:1px solid #455f76;
+  color:white
+}
+#robot-game .pick-keys button:enabled:hover{border-color:var(--hot);color:var(--hot)}
+#robot-game .pick-keys button:enabled:active{background:var(--hot);color:#090f15}
+#robot-game button:disabled{opacity:.46;cursor:default}
+#robot-game .pick-reset{color:var(--hot);margin-top:12px}
+#robot-game .pick-reset:hover{color:white}
+@media(max-width:940px){
+  #robot-game{grid-template-columns:1fr;gap:0}
+  #robot-game .pick-stage{border:0;border-bottom:1px solid var(--line)}
+  #robot-game .pick-panel{padding:24px 5% 14px}
+  #robot-game p{min-height:3.3em}
+}
+@media(max-width:500px){
+  #robot-game .pick-top,#robot-game small{font-size:10px;letter-spacing:.3px}
+  #robot-game button{font-size:13px}
+  #robot-game .pick-keys{gap:5px}
+  #robot-game p{font-size:14px;min-height:4.95em;margin-bottom:10px}
+}
+#robot-game[aria-busy=true] .pick-keys button{opacity:.65;cursor:progress}
+#robot-game .pick-rays{opacity:0;transform-origin:0 0}
+#robot-game.perfect .pick-rays{animation:pick-win .75s ease-out}
+@keyframes pick-win{
+  0%{opacity:0;transform:scale(.6)}
+  28%{opacity:1}
+  100%{opacity:0;transform:scale(1.7)}
+}
+
+/* Reserve the hint's space so the controls stay put after the first move. */
+#robot-game p{margin-bottom:0}
+#robot-game .pick-keys{padding-top:41px;position:relative}
+#robot-game .start-hint{display:none}
+#robot-game.first-move .start-hint{
+  display:block;
+  position:absolute;
+  grid-column:3 / 4;
+  inset:3px 0 auto;
+  pointer-events:none;
+  text-align:center;
+  font:600 13px var(--title);
+  color:var(--ice);
+  animation:point-down 1.5s ease-in-out infinite;
+}
+#robot-game .start-hint::after{
+  content:'';
+  display:block;
+  width:7px;
+  height:7px;
+  border:solid currentColor;
+  border-width:0 2px 2px 0;
+  margin:0 auto;
+  transform:rotate(45deg);
+}
+#robot-game.first-move [data-key="height"]{
+  background:var(--ice);
+  color:#091621;
+  border-color:var(--ice);
+  animation:hint-ring 1.5s ease-out infinite;
+}
+#robot-game.first-move [data-key="height"]:hover{background:#a8eeff}
+@keyframes point-down{50%{transform:translateY(4px)}}
+@keyframes hint-ring{
+  0%,25%{box-shadow:0 0 0 0 #75dbf866}
+  85%,100%{box-shadow:0 0 0 6px #75dbf800}
+}
