@@ -84,8 +84,10 @@ test('Servo gives the same contact email as the email button',()=>{
  assert.match(lookup('robot game'),/interlock/)
 })
 
-test('The public phone link matches the number in Servo',()=>{
+test('The public contact links match Servo',()=>{
  const html=readFileSync('index.html','utf8')
- assert.ok(html.includes('tel:+14379867097'))
- assert.ok(lookup('What is his phone number?').includes('+1 (437) 986-7097'))
+ assert.ok(html.includes('mailto:dhavalwork312@gmail.com'))
+ assert.ok(html.includes('https://www.linkedin.com/in/dhaval312/'))
+ assert.ok(lookup('Contact').includes('dhavalwork312@gmail.com'))
+ assert.ok(!lookup('What is his phone number?').includes('+1 ('))
 })

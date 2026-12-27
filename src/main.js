@@ -13,11 +13,11 @@ import {roleArt} from './roleArt.js'
 import {installClicks} from './fasteners.js'
 import {sound,setSound,playCycle,audioTime} from './sound.js'
 import {skillPanels,cycleStrip,showIfClipped} from './panels.js'
-import {createIcons,Activity,ArrowDown,ArrowUpRight,Mic,Square,ChartNoAxesCombined,ChevronDown,CircuitBoard,Cpu,Download,Factory,Gamepad2,GraduationCap,Grab,Linkedin,Mail,MapPin,Menu,Phone,Pause,Play,RefreshCw,Rotate3d,Send,Settings,Volume2,VolumeX,Wrench,X} from 'lucide'
+import {createIcons,Activity,ArrowDown,ArrowUpRight,Mic,Square,ChartNoAxesCombined,ChevronDown,CircuitBoard,Cpu,Download,Factory,Gamepad2,GraduationCap,Grab,Linkedin,Mail,MapPin,Menu,Pause,Play,RefreshCw,Rotate3d,Send,Settings,Volume2,VolumeX,Wrench,X} from 'lucide'
 import {jobs,skills,lookup,stages,baseline,cases,readings} from './data.js'
 const $=s=>document.querySelector(s)
 function icons(){
- createIcons({icons:{Activity,ArrowDown,ArrowUpRight,Mic,Square,ChartNoAxesCombined,ChevronDown,CircuitBoard,Cpu,Download,Factory,Gamepad2,GraduationCap,Grab,Linkedin,Mail,MapPin,Menu,Phone,Pause,Play,RefreshCw,Rotate3d,Send,Settings,Volume2,VolumeX,Wrench,X}})
+ createIcons({icons:{Activity,ArrowDown,ArrowUpRight,Mic,Square,ChartNoAxesCombined,ChevronDown,CircuitBoard,Cpu,Download,Factory,Gamepad2,GraduationCap,Grab,Linkedin,Mail,MapPin,Menu,Pause,Play,RefreshCw,Rotate3d,Send,Settings,Volume2,VolumeX,Wrench,X}})
 }
 const root=document.documentElement
 const reduced=matchMedia('(prefers-reduced-motion: reduce)')

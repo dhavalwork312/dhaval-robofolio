@@ -18,7 +18,7 @@ export const skills=[
  ['chart-no-axes-combined','Industrial data','Power BI, Power Apps, OEE reporting, CAN bus, Modbus, Python and MATLAB.']
 ]
 export const facts=[
- [/contact|mail|linkedin|reach|hire|phone|mobile|call|number/i,'Email dhavalwork312@gmail.com or call +1 (437) 986-7097. You can also find Dhaval on LinkedIn under Contact.'],
+ [/contact|mail|linkedin|reach|hire|phone|mobile|call|number/i,'Email dhavalwork312@gmail.com. You can also find Dhaval on LinkedIn under Contact.'],
  [/challenge|pick and place|robot game|interlock/i,'The robot challenge is in Machine Lab. It teaches how an interlock blocks unsafe moves in the simulation. Try to move the blue part in six commands.'],
  [/^servo|who are you/i,'I’m Servo, a portfolio assistant for questions about Dhaval’s experience, skills and education.'],
  [/husky|monitor|current|alarms?|injection|power (bi|apps)|reliability/i,'Dhaval monitors injection moulding systems at Husky Technologies. He investigates recurring alarms, tracks cycle and energy data and builds Power BI reports and Power Apps tools.'],

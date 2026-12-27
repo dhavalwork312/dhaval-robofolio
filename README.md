@@ -35,6 +35,6 @@ Servo accepts typed questions and optional English speech input through the brow
 
 ## Other interactions
 
-src/fasteners.js draws click feedback. src/sorter.js uses a single clock for the conveyor, carriage, gripper and envelope. The mail robot is decorative. Selecting the email link opens a draft in the visitor's email app. The contact phone number and email appear in index.html, src/data.js and the résumé. Update all three together.
+src/fasteners.js draws click feedback. src/sorter.js uses a single clock for the conveyor, carriage, gripper and envelope. The mail robot is decorative. Selecting the email link opens a draft in the visitor's email app. Public contact details appear in index.html and src/data.js; update them together. The separate résumé PDF may contain additional contact details.
 
 The four experience tracks are synthesized locally on first use in src/sound.js. A looping audio buffer drives the drawing timeline in src/main.js, so each machine maintains its own speed. Opening chat, hiding the tab, scrolling away, muting or closing a role stops its loop. Test all four roles with sound enabled after changes.
