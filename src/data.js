@@ -1,8 +1,8 @@
 export const jobs=[
  ['Husky Technologies','Proactive Monitoring Specialist / SME','Sep 2023 to present','Bolton, Ontario','factory',[
- 'I trace recurring alarms and cycle interruptions on injection moulding systems. Some investigations have helped customers avoid service visits and unnecessary part replacements.',
- 'I track availability, performance, quality, part weight and energy use. I also support PLC logic, firmware upgrades, safety retrofits and Advantage+ Elite software.',
- 'I build Power BI reports and Power Apps tools, write guides and train Customer Success teams.']],
+ 'I monitor 1,000+ injection moulding machines worldwide and trace recurring alarms and cycle interruptions. Over 3 years I have saved customers 10,000+ hours of downtime through 15,000+ proactive We Call You (WCY) technical reports.',
+ 'I track availability, performance, quality, part weight and energy use. I also support PLC logic, firmware upgrades, safety retrofits and Advantage+Elite software.',
+ 'I build Power BI reports and Power Apps tools, write guides, mentor new hires, and deliver live Advantage+Elite customer tours -- 20+ tours helping close contracts worth roughly $1M+ in subscriptions.']],
  ['Flodraulic','Electromechanical Engineering Technician Placement','Jan to Apr 2023','Georgetown, Ontario','circuit-board',[
  'I programmed a Danfoss PLUS+1 controller to communicate over CAN bus for a connected industrial application.',
  'I built wire harnesses and AC/DC panels from schematics and troubleshot radio links for remote truck operation.']],
@@ -14,14 +14,14 @@ export const jobs=[
 ]
 export const skills=[
  ['cpu','Automation & controls','PLC programming, HMI/SCADA, VFDs, motor control, RSLogix, sensors and instrumentation.'],
- ['activity','Machine reliability','Root cause analysis, preventive maintenance, cycle interruptions, alarms and firmware upgrades.'],
+ ['activity','Machine reliability','Predictive maintenance, root cause analysis (8D, 5 Whys, Six Sigma), cycle interruptions, alarms and firmware upgrades.'],
  ['chart-no-axes-combined','Industrial data','Power BI, Power Apps, OEE reporting, CAN bus, Modbus, Python and MATLAB.']
 ]
 export const facts=[
  [/contact|mail|linkedin|reach|hire|phone|mobile|call|number/i,'Email dhavalwork312@gmail.com. You can also find Dhaval on LinkedIn under Contact.'],
  [/challenge|pick and place|robot game|interlock/i,'The robot challenge is in Machine Lab. It teaches how an interlock blocks unsafe moves in the simulation. Try to move the blue part in six commands.'],
  [/^servo|who are you/i,'I’m Servo, a portfolio assistant for questions about Dhaval’s experience, skills and education.'],
- [/husky|monitor|current|alarms?|injection|power (bi|apps)|reliability/i,'Dhaval monitors injection moulding systems at Husky Technologies. He investigates recurring alarms, tracks cycle and energy data and builds Power BI reports and Power Apps tools.'],
+ [/husky|monitor|current|alarms?|injection|power (bi|apps)|reliability/i,'Dhaval monitors 1,000+ injection moulding machines worldwide at Husky Technologies using the Advantage+Elite program. He has saved 10,000+ hours of customer downtime through 15,000+ proactive WCY reports, using root cause analysis including 8D, 5 Whys and Six Sigma.'],
  [/flodraulic|can bus|plus|danfoss|radio|hydraulic/i,'At Flodraulic, Dhaval programmed a Danfoss PLUS+1 controller over CAN bus. He also built harnesses and electrical panels and worked on radio links for remote truck operation.'],
  [/royal|castor|maintenance|india/i,'At Royal Castor in Gujarat, he supported PLC equipment, helped plan preventive maintenance and performed dimensional checks.'],
  [/depot|award/i,'Dhaval advises customers on tools at The Home Depot Canada. He earned at least six Associate of the Week badges and Employee of the Month recognition.'],
