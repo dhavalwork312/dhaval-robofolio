@@ -2,7 +2,7 @@ export const jobs=[
  ['Husky Technologies','Proactive Monitoring Specialist / SME','Sep 2023 to present','Bolton, Ontario','factory',[
  'I monitor 1,000+ injection moulding machines worldwide and trace recurring alarms and cycle interruptions. Over 3 years I have saved customers 10,000+ hours of downtime through 15,000+ proactive We Call You (WCY) technical reports.',
  'I track availability, performance, quality, part weight and energy use. I also support PLC logic, firmware upgrades, safety retrofits and Advantage+Elite software.',
- 'I build Power BI reports and Power Apps tools, write guides, mentor new hires, and deliver live Advantage+Elite customer tours -- 20+ tours helping close contracts worth roughly $1M+ in subscriptions.']],
+ 'I build Power BI reports and Power Apps tools, write guides, mentor new hires, and deliver live Advantage+Elite customer tours -- 20+ tours with live Q&A for multi-plant global customers.']],
  ['Flodraulic','Electromechanical Engineering Technician Placement','Jan to Apr 2023','Georgetown, Ontario','circuit-board',[
  'I programmed a Danfoss PLUS+1 controller to communicate over CAN bus for a connected industrial application.',
  'I built wire harnesses and AC/DC panels from schematics and troubleshot radio links for remote truck operation.']],
